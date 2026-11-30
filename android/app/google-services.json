@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "846217681711",
+    "project_id": "meu-catalogo-filmes",
+    "storage_bucket": "meu-catalogo-filmes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:846217681711:android:b6e6b92c7b4b58f160dfda",
+        "android_client_info": {
+          "package_name": "com.example.catalogo_filmes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRLnbQxEksVKmq5CuHxXy47lVG93iT6qk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
