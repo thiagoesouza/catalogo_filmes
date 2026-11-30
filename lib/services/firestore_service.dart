@@ -14,7 +14,7 @@ class FirestoreService {
         .doc(uid)
         .collection('filmes')
         .orderBy('titulo')
-        .get();
+        .get(const GetOptions(source: Source.server));
 
     return snapshot.docs
         .map((doc) => Filme.fromMap(doc.data(), docId: doc.id))
